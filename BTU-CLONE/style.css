@@ -1,0 +1,429 @@
+.*{
+    font-style:arial;
+}
+
+.main-page{
+    width: 1375px;
+    height: 2400px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navigation-pannel{
+    display: flex;         
+    flex-direction: row;
+    width: 1375px;
+    height: 40px;
+    background-color: #012951;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color:white;
+    font-size: 12px;
+    
+    
+
+}
+
+.navigation-contact{
+    display: flex;
+    padding-top: 11px;
+    padding-left:130px;
+    margin:5px;
+    
+}
+.t{
+    margin:10px;
+}
+.fa-brands{
+    color:white;
+    margin-left:10px;
+}
+.navigation-extras{
+    display:flex;
+    margin-left: 250px;
+    padding-top: 12px;
+    font-size: 12px;
+}
+.x{
+    margin-left:12px;
+    color:white;
+}
+
+
+.navigation-boxbar{
+    background-color: #f26522;   
+  color: white;
+  text-decoration: none;
+  
+  border-radius: 3px;
+  font-weight: 600;
+  transition: 0.3s;
+  margin-left:12px;
+  margin-bottom: 8px;
+
+}
+
+
+.lower-nav{
+    width: 1375px;
+    height: 110px;
+    display:flex;
+}
+
+.logo{
+    width: 400px;
+    height: 110px;
+    padding-left: 130px;
+    padding-top: 30px;
+    
+    
+}
+.logo1{
+    width: 280px;
+    height: 50px;
+}
+.img{
+    width:100%;
+    height:100%;
+}
+.opts{
+    display: flex;
+    width:875px;
+    height: 110px;
+    background-color: #012951;
+    color:white;
+
+}
+.z{
+    padding-left:30px;
+    padding-top:40px;
+    color:white;
+}
+.photo-c{
+    width: 1375px;
+    height: 460px;
+}
+.slider {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+.chancellor{
+
+    display:flex;
+}
+.img-chancellor{
+    width: 500px;
+    height: 350px;
+}
+.img-chancellor2{
+    padding-top: 75px;
+    width: 30%;
+    height: 50%;
+    padding-left: 250px;
+}
+
+.y{
+    color:#012951;
+}
+.chancellor-info{
+    width: 800px;
+    height: 270px;
+    padding-top:80px;
+}
+.chancellor-message{
+    display:flex;
+    width: 1170px;
+    height:540px;
+    align-items: center;
+}
+.about-btu{
+    width:350px;
+    height: 540px;
+    padding-left:120px;
+
+}
+.main-about-btu{
+    font-size:  24px;
+}
+.message-about-btu{
+    color:grey;
+    font-size:small;
+}
+
+.latest-news{
+    width: 400px;
+    height:540px;
+    padding-left:120px;
+    
+}
+.latest-news-tittle{
+    font-size:24px;
+}
+.n{
+    display:block;
+    padding-top:12px;
+    text-decoration: none;
+    color:grey;
+}
+
+.important-links{
+    width:400px;
+    height:540px;
+    padding-left:50px;
+}
+
+.important-links-heading{
+    font-size:24px;
+}
+.ili{
+    display:block;
+    padding-top:12px;
+    text-decoration:none;
+    color:#012951;
+    border-bottom: 1px solid black;
+}
+.extra-info-blue{
+    width:1140px;
+    height:290px;
+    padding-left: 100px;
+    
+}
+.extra-info-blue2{
+    width:1140px;
+    height:290px;
+    background-color: #012951;
+    display: flex;
+
+}
+.admission-blue{
+    display:block;
+    width: 220px;
+    height: 250px;
+}
+
+.b{
+    display:block;
+    padding-top:18px;
+    padding-left:15px;
+    text-decoration: none;
+    color:white;
+    font-size:14px;
+    
+    
+
+}
+.blue-heading{
+    font-size: 24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+    
+}
+.affliated-blue{
+    width: 220px;
+    height:250px;
+    display:block;
+}
+.affliated-blue-head{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+
+}
+.blue-x{
+    display:block;
+    padding-top:18px;
+    padding-left:15px;
+    text-decoration: none;
+    color:white;
+    font-size:14px;
+
+}
+.circulars{
+    width:220px;
+    height:250px;
+    display:block;
+}
+.circulars-heading{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+    
+}
+.circulars-x{
+    display:block;
+    padding-top:18px;
+    padding-left:15px;
+    text-decoration: none;
+    color:white;
+    font-size:14px;
+
+}
+.Examination{
+    width:220px;
+    height:250px;
+    display:block;
+    padding-left:70px;
+}
+.examination-heading{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+
+}
+.examination-x{
+    display:block;
+    padding-top:18px;
+    padding-left:15px;
+    text-decoration: none;
+    color:white;
+    font-size:14px;
+}
+.student-support{
+    width:220px;
+    height:250px;
+    display:block;
+    
+
+}
+.student-support-headings{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+
+}
+.student-support-x{
+     display:block;
+    padding-top:18px;
+    padding-left:15px;
+    text-decoration: none;
+    color:white;
+    font-size:14px;
+
+}
+.press{
+    width:1170px;
+    height:450px;
+    padding-top:100px;
+}
+.press-sub{
+    
+}
+.press-sub1{
+    display:flex;
+
+}
+.press-heading{
+    font-size:24px;
+}
+.press-row1{
+    width:100px;
+    height:100px;
+    padding-top:30px;
+}
+
+.ending-info{
+    width: 1387px;
+    height: 400px;
+    background-color: #012951;
+    display: flex;
+}
+.about-btu-end{
+    width: 300px;
+    height:300px;
+    padding-left:50px;
+
+}
+.about-btu-heading{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+}
+.about-btu-info{
+    padding-top:40px;
+    color:white;
+    font-size:12px;
+
+    
+}
+.about-btu-info2{
+    color:white;
+}
+.end-contact{
+    width: 300px;
+    height:300px;
+    padding-left:50px;
+
+}
+.end-contact-heading{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+
+}
+.end-contact-info{
+    padding-top:40px;
+    color:white;
+    font-size:12px;
+
+}
+.end-btu{
+    width: 300px;
+    height:300px;
+    padding-left:50px;
+
+}
+.end-btu-head{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+
+}
+.end-btu-info{
+    display:block;
+    text-decoration: none;
+
+}
+.end-btu-x{
+    display:block;
+    padding-top:18px;
+    padding-left:15px;
+    text-decoration: none;
+    color:white;
+    font-size:14px;
+
+}
+.other-links-end{
+    width: 300px;
+    height:300px;
+    
+}
+.other-links-head{
+    font-size:24px;
+    padding-left:15px;
+    color:white;
+    padding-top:15px;
+}
+
+.other-links-info{
+    display:block;
+    text-decoration: none;
+}
